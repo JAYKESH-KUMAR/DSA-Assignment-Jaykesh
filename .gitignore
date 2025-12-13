@@ -1,9 +1,28 @@
-# Ignore compiled files
-*.class
+# Windows shortcuts
+*.lnk
 
-# Ignore editor settings
+# Images
+*.jpg
+*.png
+*.bmp
+
+# Office files
+*.docx
+*.pptx
+*.xlsx
+*.accdb
+*.pub
+
+# Zip files
+*.zip
+
+# System files
+desktop.ini
+
+# Editors
 .vscode/
 
-# Ignore logs
-*.log
+# Executables
+*.exe
+
 
